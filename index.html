@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookRent | Aluguel e Assinatura de Livros</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="#F4A261"/>
+                    <path d="M8 7h10a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H8V7z" fill="#0D1B2A"/>
+                    <path d="M18 7h2a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-2V7z" fill="#1B4F72"/>
+                    <rect x="10" y="11" width="6" height="1.5" rx="0.75" fill="#F4A261"/>
+                    <rect x="10" y="14" width="8" height="1.5" rx="0.75" fill="#F4A261" opacity="0.6"/>
+                    <rect x="10" y="17" width="5" height="1.5" rx="0.75" fill="#F4A261" opacity="0.4"/>
+                </svg>
+                <span class="logo-text">Book<span>Rent</span></span>
+            </div>
+            <nav class="navbar" id="navbar">
+                <a href="#inicio">Início</a>
+                <a href="#beneficios">Benefícios</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#planos">Planos</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#planos" class="btn-header">Assinar Agora</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-bg-pattern"></div>
+            <div class="hero-content">
+                <span class="hero-eyebrow">Plataforma #1 de Aluguel de Livros</span>
+                <h1>Leia Mais.<br><span class="hero-accent">Acumule Menos.</span></h1>
+                <p>Acesse os melhores títulos de tecnologia, negócios e desenvolvimento pessoal por uma fração do preço. Alugue avulso ou assine um plano e leia sem limites.</p>
+                <div class="hero-ctas">
+                    <a href="#catalogo" class="btn-primary">Explorar Catálogo</a>
+                    <a href="#planos" class="btn-outline">Ver Planos</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-num">+2.400</span><span class="stat-label">Títulos</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num">+18k</span><span class="stat-label">Leitores</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">Avaliação</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="books-stack">
+                    <div class="book-spine b1"></div>
+                    <div class="book-spine b2"></div>
+                    <div class="book-spine b3"></div>
+                    <div class="book-cover-main">
+                        <img src="https://covers.openlibrary.org/b/id/12004890-L.jpg" alt="Clean Code" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFÍCIOS -->
+        <section id="beneficios" class="benefits-section">
+            <div class="section-header">
+                <span class="section-eyebrow">Por que BookRent?</span>
+                <h2>A forma mais inteligente de consumir conhecimento</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Catálogo Premium</h3>
+                    <p>Mais de 2.400 títulos selecionados de tecnologia, negócios, ciência e literatura. Atualizado semanalmente.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Entrega em 48h</h3>
+                    <p>Receba o livro físico em casa ou retire em nossos pontos parceiros. Devolução sem burocracia.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Economia Real</h3>
+                    <p>Economize até 80% em relação à compra. Leia o livro, devolva e avance para o próximo.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                    </div>
+                    <h3>Sustentabilidade</h3>
+                    <p>Cada livro alugado economiza papel e reduz o consumo. Fazemos parte da economia circular.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Comunidade Ativa</h3>
+                    <p>Avalie, recomende e conecte-se com leitores que compartilham seus interesses.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.32 1H6.3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.41 8.77a16 16 0 0 0 6 6l1.14-1.14a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <h3>Suporte 7 dias</h3>
+                    <p>Atendimento via chat, e-mail e telefone. Nosso assistente IA responde em segundos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATÁLOGO -->
+        <section id="catalogo" class="catalog-section">
+            <div class="section-header">
+                <span class="section-eyebrow">Nosso Acervo</span>
+                <h2>Catálogo de Livros</h2>
+            </div>
+            <div class="catalog-filters">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="tecnologia">Tecnologia</button>
+                <button class="filter-btn" data-filter="negocios">Negócios</button>
+                <button class="filter-btn" data-filter="desenvolvimento">Dev. Pessoal</button>
+                <button class="filter-btn" data-filter="ciencia">Ciência</button>
+            </div>
+            <div class="book-grid" id="book-grid">
+                <!-- Cards gerados pelo JS -->
+            </div>
+        </section>
+
+        <!-- PLANOS -->
+        <section id="planos" class="plans-section">
+            <div class="section-header light">
+                <span class="section-eyebrow">Assinaturas</span>
+                <h2>Escolha o Plano Ideal</h2>
+                <p>Cancele quando quiser. Sem taxas ocultas.</p>
+            </div>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-tier">Básico</div>
+                    <div class="plan-price"><span class="plan-currency">R$</span>29<span class="plan-period">/mês</span></div>
+                    <p class="plan-desc">Ideal para leitores casuais que querem economizar.</p>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> 2 livros simultâneos</li>
+                        <li><span class="check">✓</span> Prazo de 14 dias por livro</li>
+                        <li><span class="check">✓</span> Catálogo completo</li>
+                        <li><span class="check">✓</span> Entrega em pontos parceiros</li>
+                        <li class="off"><span>✗</span> Entrega em domicílio</li>
+                        <li class="off"><span>✗</span> Acesso à lista VIP</li>
+                    </ul>
+                    <a href="#contato" class="btn-plan">Assinar Básico</a>
+                </div>
+                <div class="plan-card featured">
+                    <div class="plan-badge">Mais Popular</div>
+                    <div class="plan-tier">Plus</div>
+                    <div class="plan-price"><span class="plan-currency">R$</span>59<span class="plan-period">/mês</span></div>
+                    <p class="plan-desc">Para leitores frequentes que querem o máximo.</p>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> 5 livros simultâneos</li>
+                        <li><span class="check">✓</span> Prazo de 21 dias por livro</li>
+                        <li><span class="check">✓</span> Catálogo completo + lançamentos</li>
+                        <li><span class="check">✓</span> Entrega em domicílio grátis</li>
+                        <li><span class="check">✓</span> Acesso à lista VIP</li>
+                        <li><span class="check">✓</span> 1 livro para ficar por mês</li>
+                    </ul>
+                    <a href="#contato" class="btn-plan featured">Assinar Plus</a>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-tier">Corporativo</div>
+                    <div class="plan-price"><span class="plan-currency">R$</span>149<span class="plan-period">/mês</span></div>
+                    <p class="plan-desc">Para empresas, universidades e equipes de leitura.</p>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> Livros ilimitados</li>
+                        <li><span class="check">✓</span> Até 10 usuários</li>
+                        <li><span class="check">✓</span> Catálogo corporativo exclusivo</li>
+                        <li><span class="check">✓</span> Entrega expressa 24h</li>
+                        <li><span class="check">✓</span> Relatórios de leitura da equipe</li>
+                        <li><span class="check">✓</span> Gerente de conta dedicado</li>
+                    </ul>
+                    <a href="#contato" class="btn-plan">Falar com Consultor</a>
+                </div>
+            </div>
+            <p class="plans-note">Todos os planos incluem acesso ao assistente IA e suporte prioritário. Aluguel avulso disponível a partir de R$ 9,90.</p>
+        </section>
+
+        <!-- DEPOIMENTOS -->
+        <section id="depoimentos" class="testimonials-section">
+            <div class="section-header">
+                <span class="section-eyebrow">O que dizem nossos leitores</span>
+                <h2>Histórias Reais de Quem Lê com a BookRent</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Economizei mais de R$ 600 em livros técnicos em apenas 4 meses. A qualidade dos exemplares é impecável e a entrega é muito rápida."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LM</div>
+                        <div><strong>Lucas Mendes</strong><span>Desenvolvedor Full-Stack</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured-testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"O plano Plus mudou minha rotina de estudos. Consigo ler até 3 livros por mês com qualidade e sem gastar uma fortuna. O assistente de IA me ajuda a escolher as leituras certas."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CP</div>
+                        <div><strong>Camila Pereira</strong><span>Analista de Dados, São Paulo</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Implantei o plano Corporativo na minha empresa e o resultado foi surpreendente. A equipe lê mais e o custo foi 70% menor do que montar uma biblioteca física."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RF</div>
+                        <div><strong>Rafael Figueira</strong><span>CEO, TechStart Soluções</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>"Universitária em tempo integral, o plano Básico cabe perfeitamente no meu bolso. Já li mais de 20 livros acadêmicos sem pesar no orçamento."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AO</div>
+                        <div><strong>Ana Oliveira</strong><span>Estudante de Engenharia</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="faq-section">
+            <div class="section-header">
+                <span class="section-eyebrow">Dúvidas Frequentes</span>
+                <h2>Perguntas que todo leitor faz</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como funciona o aluguel de livros?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Você escolhe o livro no catálogo, agenda a retirada ou solicita entrega, lê no prazo combinado (14 ou 21 dias conforme o plano) e devolve. Simples assim. Você pode renovar o prazo uma vez caso precise de mais tempo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>E se eu danificar ou perder o livro?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Danos leves (marcas, dobras) são cobertos por nossa política de uso. Em caso de danos severos ou perda, é cobrado o valor de reposição do exemplar, que é sempre informado antes do aluguel. Assinantes Plus têm 1 sinistro gratuito por semestre.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Posso cancelar minha assinatura a qualquer momento?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim. Você cancela a qualquer momento sem multa. O acesso continua ativo até o fim do período já pago. Basta acessar sua conta e clicar em "Cancelar assinatura".</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como funciona a entrega e devolução?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A entrega é feita em até 48h em todo o Brasil (plano Plus e Corporativo). Para o plano Básico, a retirada é em pontos parceiros. A devolução pode ser feita no mesmo ponto ou agendando uma coleta no seu endereço (taxa de R$ 7,90).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Posso comprar um livro que estou alugando?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Se você amou o livro e quer ficar com ele, oferecemos a opção de compra com desconto (você paga apenas a diferença entre o aluguel já pago e o valor de venda). Assinantes Plus têm 1 livro incluso para ficar por mês.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>O assistente IA do chat pode me ajudar a escolher livros?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Com certeza! Nosso assistente conhece todo o catálogo, planos e regras da BookRent. Basta descrever o que você está buscando — tema, autor, nível de dificuldade — e ele fará recomendações personalizadas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <span class="section-eyebrow">Fale Conosco</span>
+                    <h2>Tem alguma dúvida?<br>A gente resolve.</h2>
+                    <p>Nossa equipe está disponível de segunda a sábado, das 8h às 20h. Você também pode usar o chat IA para respostas instantâneas.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.32 1H6.3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.41 8.77a16 16 0 0 0 6 6l1.14-1.14a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>(86) 3333-4444</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>contato@bookrent.com.br</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Teresina, PI</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto">
+                            <option value="">Selecione o assunto</option>
+                            <option>Dúvida sobre aluguel</option>
+                            <option>Planos de assinatura</option>
+                            <option>Problema com entrega</option>
+                            <option>Sugestão de livro</option>
+                            <option>Outros</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" rows="5" placeholder="Descreva sua dúvida ou mensagem..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#F4A261"/><path d="M8 7h10a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H8V7z" fill="#0D1B2A"/><path d="M18 7h2a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-2V7z" fill="#1B4F72"/><rect x="10" y="11" width="6" height="1.5" rx="0.75" fill="#F4A261"/></svg>
+                    <span class="logo-text">Book<span>Rent</span></span>
+                </div>
+                <p>A plataforma de aluguel de livros físicos mais completa do Brasil. Leia mais, gaste menos.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Plataforma</h4>
+                    <a href="#catalogo">Catálogo</a>
+                    <a href="#planos">Planos</a>
+                    <a href="#beneficios">Como funciona</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <a href="#">Sobre nós</a>
+                    <a href="#contato">Contato</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BookRent S.A. Todos os direitos reservados.</p>
+            <p>Desenvolvimento Web para IA — Tecnologia em Inteligência Artificial (PIT)</p>
+        </div>
+    </footer>
+
+    <!-- MODAL DE AGENDAMENTO -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="modal-rent">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h3 class="modal-title">Agendar Retirada</h3>
+            <div class="modal-book-info" id="modal-book-info"></div>
+            <form id="rent-form">
+                <div class="form-group">
+                    <label>Data de Retirada</label>
+                    <input type="date" id="rent-date" required>
+                </div>
+                <div class="form-group">
+                    <label>Forma de Entrega</label>
+                    <select id="rent-delivery">
+                        <option value="ponto">Retirar em ponto parceiro</option>
+                        <option value="domicilio">Entrega em domicílio (Planos Plus/Corp.)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Período de aluguel</label>
+                    <select id="rent-period">
+                        <option value="14">14 dias</option>
+                        <option value="21">21 dias (Planos Plus/Corp.)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Confirmar Agendamento</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CHATBOT -->
+    <div class="chatbot-wrapper" id="chatbot-wrapper">
+        <button class="chatbot-toggle" id="chatbot-toggle" aria-label="Abrir chat">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span class="chatbot-badge" id="chatbot-badge">IA</span>
+        </button>
+        <div class="chatbot-panel" id="chatbot-panel">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">BR</div>
+                    <div>
+                        <strong>Assistente BookRent</strong>
+                        <span class="chatbot-status">● Online agora</span>
+                    </div>
+                </div>
+                <div class="chatbot-header-actions">
+                    <button class="btn-clear-chat" id="btn-clear-chat" title="Limpar conversa">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                    </button>
+                    <button class="chatbot-close-btn" id="chatbot-close-btn">✕</button>
+                </div>
+            </div>
+            <div class="chatbot-key-bar" id="chatbot-key-bar">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <input type="password" id="chatbot-key-input" placeholder="Cole sua chave API do Gemini (Google AI Studio)...">
+                <button id="btn-save-key">Salvar</button>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="bot-msg-wrap">
+                    <div class="bot-avatar">BR</div>
+                    <div class="bot-msg">Olá! 👋 Sou o assistente inteligente da <strong>BookRent</strong>. Posso te ajudar com recomendações de livros, informações sobre planos, preços e muito mais. Para começar, cole sua <strong>chave da API Gemini</strong> (Google AI Studio) no campo acima!</div>
+                </div>
+            </div>
+            <div class="chatbot-suggestions" id="chatbot-suggestions">
+                <button class="suggestion-btn" data-msg="Quais livros de programação vocês têm?">📚 Livros de programação</button>
+                <button class="suggestion-btn" data-msg="Como funcionam os planos de assinatura?">💳 Ver planos</button>
+                <button class="suggestion-btn" data-msg="Qual o prazo de entrega?">🚚 Prazo de entrega</button>
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" id="chatbot-user-input" placeholder="Digite sua mensagem...">
+                <button id="btn-send-chat">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
